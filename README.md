@@ -18,13 +18,13 @@ Windows 桌面版国家统一法律职业资格考试机考全流程模拟器：
 编译产物（Windows exe / 发布 zip）不进 git 历史，放在本仓库 **Releases** 附件中：
 
 - Release：[v3.1.1](https://github.com/sedifcbsawhjfegh/fakao-exam-simulator/releases/tag/v3.1.1)
-- 资产：`法考全真机考模拟器-v3.1.1.zip`，**108,878,512 字节**（约 103.8 MiB）
+- 资产：`fakao-exam-simulator-v3.1.1.zip`（下载页显示名「法考全真机考模拟器-v3.1.1.zip」），**108,878,512 字节**（约 103.8 MiB）
 - SHA256：`CD58F8B7DAB038B5AA6FBED2210DEE2DBD68047DA609514B081B3BB1D9E83D77`
 
 下载后先核对摘要，再解压（保持「程序」「laws」「题库」目录完整）：
 
 ```powershell
-Get-FileHash .\法考全真机考模拟器-v3.1.1.zip -Algorithm SHA256
+Get-FileHash .\fakao-exam-simulator-v3.1.1.zip -Algorithm SHA256
 ```
 
 **exe 双击即用**：解压后双击根目录 `法考全真机考模拟器.exe`，首次运行过「环境自检」后进入候考页，无需安装。
