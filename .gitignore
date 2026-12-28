@@ -1,0 +1,26 @@
+# 编译产物与运行时（体积大，随 Release 附件分发，不进 git 历史）
+*.exe
+*.zip
+*.7z
+*.msi
+程序/
+dist/
+build/
+release/
+node_modules/
+electron-cache/
+lawcache/
+stage/
+__pycache__/
+
+# 生成的单文件网页（由 scripts/build-web.js 重建）
+app/index.html
+法考全真机考模拟器.html
+
+# 临时与系统文件
+*.log.tmp
+*.bak
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,9 @@
+{
+  "name": "fakao-exam-simulator",
+  "version": "3.1.1",
+  "description": "法考全真机考模拟器（离线示例题库）",
+  "main": "main.js",
+  "author": "MiniMax Code",
+  "license": "MIT",
+  "dependencies": {}
+}

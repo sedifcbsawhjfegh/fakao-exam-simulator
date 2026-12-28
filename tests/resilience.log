@@ -1,0 +1,121 @@
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE
+start-page=page-envcheck
+draft-corrupt {"active":"page-login","recoveryOpen":false}
+draft-after null
+shot 损坏草稿-自动清空-登录页
+corrupt-wrongbook {"active":"page-wrongbook","cards":0,"boxText":"错题本为空。在「练习复盘」模式完成一次客观题练习或专项练习，交卷后答错的题会自动收录到这里。","summary":"","listLen":0}
+shot 错题本损坏JSON-空态提示
+drill-page-after-corrupt {"active":"page-drill","wrongDisabled":true,"info":"错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。"}
+shot 损坏错题本后-专项练习页正常
+lowres-800x600 {"active":"page-envcheck","warnVisible":true,"warn":"发现以下环境问题（不阻塞进入）：屏幕分辨率 800×600 低于 1024×768，部分按钮可能显示不全。","rows":5,"goDisabled":false}
+shot 800x600-低分屏红字提示
+RESILIENCE DONE

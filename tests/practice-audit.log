@@ -1,0 +1,363 @@
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":347,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+obj2-sample {"bank":349,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":13,"count":6,"types":{"case":5,"doc":1}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 78 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 82 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":2,"total":28,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":25}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":13,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":347,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+obj2-sample {"bank":349,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":31,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 78 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 82 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":1,"total":31,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":29}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":31,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":347,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+obj2-sample {"bank":349,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":50,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 78 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 82 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":2,"total":30,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":27}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":50,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":372,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":98,"pts":150}
+obj2-sample {"bank":360,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":50,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 80 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 91 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":2,"total":30,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":27}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":50,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":374,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":99,"pts":150}
+obj2-sample {"bank":371,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":51,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 81 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 91 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":1,"total":30,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":18,"summary":"错题本共 18 道题，涉及 1 个学科：刑法 18","hasAns":true,"analysisEls":17,"removeBtns":18}
+shot 1024x768-错题本
+wrongbook-remove {"cards":17,"saved":17}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（17 题）","count":17,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":17,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（17 题）","total":27}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":51,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":348,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+obj2-sample {"bank":396,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":52,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 81 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 91 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":2,"total":31,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":28}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":52,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":348,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":99,"pts":150}
+obj2-sample {"bank":396,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":57,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 81 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 91 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":1,"total":29,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":26}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":57,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":348,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":99,"pts":150}
+obj2-sample {"bank":396,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":58,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 81 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 91 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":2,"total":33,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":18,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":30}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":58,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":348,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":99,"pts":150}
+obj2-sample {"bank":396,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":58,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 81 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 91 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":2,"total":26,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":22}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":58,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":535,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+obj2-sample {"bank":590,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":58,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 116 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 140 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":1,"total":29,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":26}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":58,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE
+entry-visible {"drill":"block","wb":"block","hist":"block"}
+shot 1024x768-候考页-专项练习入口
+exam-hidden {"drill":"none","wb":"none","hist":"none"}
+drill-page {"page":"page-drill","subjects":18,"counts":"10,20,50","wrongDisabled":true}
+shot 1024x768-专项练习页
+obj1-sample {"bank":535,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+obj2-sample {"bank":590,"count":100,"types":{"single":50,"multi":35,"indef":15},"unique":100,"pts":150}
+subj-sample {"bank":63,"count":6,"types":{"essay":1,"case":5}}
+laws {"total":21,"articles":4200,"groups":{"宪法":1,"刑法":1,"刑事诉讼法":1,"民法":1,"民事诉讼法":1,"行政法":3,"商法":6,"经济法":5,"国际法":2},"hint":"电子法条：20 部法律全文、4200 条（九大类）：宪法 1部/143条 · 刑法 1部/494条 · 刑事诉讼法 1部/308条 · 民法 1部/1260条 · 民事诉讼法 1部/291条 · 行政法 3部/279条 · 商法 6部/1037条 · 经济法 5部/334条 · "}
+drill-minfa 该学科共 116 题，本次抽取 20 题
+shot 1024x768-专项练习-民法题量
+subject-info 该学科共 140 题，本次抽取 20 题
+subject-drill {"active":"page-objective","key":"drill_subject","name":"学科专项 · 刑法（20 题）","count":20,"subjOk":true,"drill":true,"minutes":36}
+submit-modal 本考试科目所有试题均已作答，是否确认交卷？
+practice-review {"active":"page-review","title":"学科专项 · 刑法（20 题） · 考试结果与作答回顾","wrongInReview":19,"rightInReview":1,"nextModal":false,"wrongbook":19,"rec":{"source":"practice","drill":true,"drillType":"subject","subject":"刑法","score":1,"total":33,"stats":1}}
+shot 1024x768-练习复盘-解析页
+wrongbook {"active":"page-wrongbook","cards":19,"summary":"错题本共 19 道题，涉及 1 个学科：刑法 19","hasAns":true,"analysisEls":19,"removeBtns":19}
+shot 1024x768-错题本
+wrongbook-remove {"cards":18,"saved":18}
+records-stats {"active":"page-records","stats":true,"statCount":3,"bars":1,"points":1,"groups":2,"oldCompat":true,"statText":"累计练习次数1 次"}
+shot 1024x768-成绩记录-练习统计
+wrong-drill {"active":"page-objective","key":"wrongbook","name":"错题重练（18 题）","count":18,"drill":true,"drillType":"wrong"}
+shot 1024x768-错题重练
+wrong-drill-submit {"active":"page-review","wrongbook":18,"rec":{"source":"practice","drill":true,"drillType":"wrong","paper":"错题重练（18 题）","total":30}}
+shot 1024x768-错题重练-交卷解析
+records-stats-2 {"points":2,"lines":1,"count":"累计练习次数2 次"}
+shot 1024x768-成绩记录-练习统计-两次趋势
+subj-drill {"active":"page-subjective","key":"subj","name":"主观题 · 案例分析 / 法律文书 / 论述","count":63,"drill":true,"minutes":240}
+subj-drill-modal 本考试科目尚有 3 道试题未作答，是否交卷？考生可返回作答或确认交卷。提示：按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场；正式考试中请服从监考员安排。本模拟器练习时可提前交卷，不设开考 30 分钟内禁止交
+subj-drill-submit {"active":"page-review","nextModal":false,"title":"主观题 · 案例分析 / 法律文书 / 论述 · 作答回顾","groups":"subj/practice"}
+shot 1024x768-只做主观题-练习复盘
+final-exam-hidden {"drill":"none","wb":"none","hist":"none","active":"page-arrival"}
+PRACTICE AUDIT DONE

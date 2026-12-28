@@ -1,0 +1,9 @@
+first-page page-envcheck
+arrival-page page-arrival
+arrival-note 本场模拟时间轴：客观题模拟 · 第 1 批次（9 月 12 日）试卷一 9:00–12:00 · 入场窗口 8:15–9:30（开考前 45 分钟至开考后 30 分钟）；下午场试卷二 14:30–17:30（入场窗口 13:45–15:00）。模拟器已自动进入可入场时段，点任一入口即开始；不受本机时间影响。
+note-anchored-to-sim OK
+normal-entry OK {"page":"page-login","modal":false}
+late-entry-exam OK {"page":"page-arrival","modalTitle":"禁止入场","modalBody":"按《国家统一法律职业资格考试应试规则》第五条：考试开始三十分钟后，应试人员不得进入考场（当前为迟到场景自检：模拟开考后 30 分钟以上）。","open":true}
+late-entry-practice OK {"page":"page-login","modalOpen":false,"toast":"提示：迟到场景自检——全真模式此时禁止入场，练习模式已提示并放行。×"}
+practice-login page-waiting
+LATE-ENTRY DONE

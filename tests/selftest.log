@@ -1,0 +1,833 @@
+2026-12-27T16:07:28.789Z did-finish-load
+2026-12-27T16:07:29.604Z ST called
+2026-12-27T16:07:29.606Z selftest start
+2026-12-27T16:07:30.512Z app-version 版本 v2.6.0
+2026-12-27T16:07:31.075Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T16:07:32.227Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T16:07:32.546Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:32.941Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T16:07:33.194Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T16:07:33.571Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T16:07:33.839Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T16:07:34.264Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T16:07:34.504Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T16:07:34.976Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T16:07:35.233Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T16:07:35.612Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T16:07:35.997Z arrival-batch 2
+2026-12-27T16:07:36.000Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T16:07:36.264Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:36.594Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T16:07:36.867Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:37.308Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T16:07:37.963Z objective-start page-objective/obj1/100
+2026-12-27T16:07:37.968Z batch-switch-pick {"batch":"2","first3":["R221020","R221005","R221012"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T16:07:38.134Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:38.566Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T16:07:39.100Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:39.495Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T16:07:40.128Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T16:07:40.136Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:40.719Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T16:07:42.034Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T16:07:42.562Z next-paper-1 obj2
+2026-12-27T16:07:42.781Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:43.579Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T16:07:43.589Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:44.158Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T16:07:44.635Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T16:07:44.935Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T16:07:46.400Z subjective-start page-subjective/subj/6
+2026-12-27T16:07:46.975Z law-hits 1
+2026-12-27T16:07:47.178Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:07:47.593Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T16:07:47.703Z subj-checkpoint-A {"opt":"business","answers":["RS21-13"],"idx":0,"qid":"RS21-13","taLen":76,"picked":["RS21-13","RS21-14","RS21-15","RS21-16","RS21-17","RS21-18"]}
+2026-12-27T16:07:47.902Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T16:07:48.831Z subj-checkpoint-C 主观题已交卷
+2026-12-27T16:07:49.093Z subj-checkpoint-D
+2026-12-27T16:07:49.867Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T16:07:50.182Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T16:07:50.428Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T16:07:50.788Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T16:07:51.029Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T16:07:51.407Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T16:07:51.413Z network-external-resources [] -> OK
+2026-12-27T16:07:51.414Z SELFTEST DONE
+2026-12-27T16:14:43.305Z did-finish-load
+2026-12-27T16:14:44.120Z ST called
+2026-12-27T16:14:44.120Z selftest start
+2026-12-27T16:14:45.038Z app-version 版本 v2.6.0
+2026-12-27T16:14:45.229Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T16:14:45.824Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T16:14:46.060Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:46.178Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T16:14:46.404Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T16:14:46.518Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T16:14:46.747Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T16:14:46.868Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T16:14:47.089Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T16:14:47.249Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T16:14:47.482Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T16:14:47.609Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T16:14:47.981Z arrival-batch 2
+2026-12-27T16:14:47.982Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T16:14:48.249Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:48.349Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T16:14:48.608Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:48.720Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T16:14:49.343Z objective-start page-objective/obj1/100
+2026-12-27T16:14:49.344Z batch-switch-pick {"batch":"2","first3":["R221048","R221004","R221026"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T16:14:49.500Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:49.621Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T16:14:50.049Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:50.152Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T16:14:50.486Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T16:14:50.489Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:50.801Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T16:14:51.757Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T16:14:52.270Z next-paper-1 obj2
+2026-12-27T16:14:52.425Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:52.891Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T16:14:52.894Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:53.189Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T16:14:53.653Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T16:14:53.747Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T16:14:55.210Z subjective-start page-subjective/subj/6
+2026-12-27T16:14:55.741Z law-hits 1
+2026-12-27T16:14:55.927Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T16:14:56.066Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T16:14:56.175Z subj-checkpoint-A {"opt":"business","answers":["RS19-1"],"idx":0,"qid":"RS19-1","taLen":76,"picked":["RS19-1","RS19-2","RS19-3","RS19-4","RS19-6","RS19-5"]}
+2026-12-27T16:14:56.364Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T16:14:57.302Z subj-checkpoint-C 主观题已交卷
+2026-12-27T16:14:57.568Z subj-checkpoint-D
+2026-12-27T16:14:58.299Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T16:14:58.414Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T16:14:58.641Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T16:14:58.762Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T16:14:58.986Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T16:14:59.111Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T16:14:59.113Z network-external-resources [] -> OK
+2026-12-27T16:14:59.114Z SELFTEST DONE
+2026-12-27T17:04:52.042Z did-finish-load
+2026-12-27T17:04:52.847Z ST called
+2026-12-27T17:04:52.848Z selftest start
+2026-12-27T17:04:53.762Z app-version 版本 v2.7.0
+2026-12-27T17:04:54.043Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T17:04:54.964Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T17:04:55.206Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:04:55.826Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T17:04:56.044Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:04:56.164Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T17:04:56.385Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:04:56.901Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T17:04:57.120Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:04:57.277Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T17:04:57.493Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:04:57.633Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T17:04:58.005Z arrival-batch 2
+2026-12-27T17:04:58.006Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T17:04:58.270Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:04:58.498Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T17:04:58.752Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:04:58.880Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T17:04:59.498Z objective-start page-objective/obj1/100
+2026-12-27T17:04:59.500Z batch-switch-pick {"batch":"2","first3":["R231040","R221020","R221005"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T17:04:59.656Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:05:00.061Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T17:05:00.489Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:05:00.604Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T17:05:00.989Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T17:05:00.992Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:05:01.332Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T17:05:02.336Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T17:05:02.854Z next-paper-1 obj2
+2026-12-27T17:05:03.012Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:05:03.516Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T17:05:03.519Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:05:04.307Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T17:05:04.769Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T17:05:05.344Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T17:05:06.811Z subjective-start page-subjective/subj/6
+2026-12-27T17:05:07.342Z law-hits 1
+2026-12-27T17:05:07.532Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:05:07.720Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T17:05:07.827Z subj-checkpoint-A {"opt":"business","answers":["RS19-1"],"idx":0,"qid":"RS19-1","taLen":76,"picked":["RS19-1","RS19-3","RS19-3","RS19-2","RS19-6","RS19-5"]}
+2026-12-27T17:05:08.010Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T17:05:08.941Z subj-checkpoint-C 主观题已交卷
+2026-12-27T17:05:09.201Z subj-checkpoint-D
+2026-12-27T17:05:09.934Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:05:10.036Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T17:05:10.740Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:05:10.855Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T17:05:11.082Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:05:11.709Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T17:05:11.711Z network-external-resources [] -> OK
+2026-12-27T17:05:11.712Z SELFTEST DONE
+2026-12-27T17:09:41.856Z did-finish-load
+2026-12-27T17:09:42.659Z ST called
+2026-12-27T17:09:42.660Z selftest start
+2026-12-27T17:09:43.573Z app-version 版本 v2.7.0
+2026-12-27T17:09:44.270Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T17:09:45.042Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T17:09:45.693Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:45.900Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T17:09:46.126Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:09:46.768Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T17:09:47.000Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:09:47.217Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T17:09:47.825Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:09:48.055Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T17:09:48.280Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:09:48.870Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T17:09:49.242Z arrival-batch 2
+2026-12-27T17:09:49.243Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T17:09:49.509Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:49.857Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T17:09:50.116Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:50.271Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T17:09:50.894Z objective-start page-objective/obj1/100
+2026-12-27T17:09:50.896Z batch-switch-pick {"batch":"2","first3":["R221050","R231031","R231006"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T17:09:51.052Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:51.246Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T17:09:51.675Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:51.848Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T17:09:52.516Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T17:09:52.518Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:52.849Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T17:09:53.846Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T17:09:54.372Z next-paper-1 obj2
+2026-12-27T17:09:54.527Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:55.114Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T17:09:55.117Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:55.412Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T17:09:55.876Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T17:09:56.144Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T17:09:57.608Z subjective-start page-subjective/subj/6
+2026-12-27T17:09:58.135Z law-hits 1
+2026-12-27T17:09:58.320Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:09:58.447Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T17:09:58.551Z subj-checkpoint-A {"opt":"business","answers":["T07"],"idx":0,"qid":"T07","taLen":76,"picked":["T07","RS224-02","RS224-03","RS224-01","RS224-04","RS224-05"]}
+2026-12-27T17:09:58.737Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T17:09:59.665Z subj-checkpoint-C 主观题已交卷
+2026-12-27T17:09:59.928Z subj-checkpoint-D
+2026-12-27T17:10:00.674Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:10:00.773Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T17:10:00.999Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:10:01.110Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T17:10:01.339Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:10:02.033Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T17:10:02.034Z network-external-resources [] -> OK
+2026-12-27T17:10:02.035Z SELFTEST DONE
+2026-12-27T17:12:17.576Z did-finish-load
+2026-12-27T17:12:18.381Z ST called
+2026-12-27T17:12:18.383Z selftest start
+2026-12-27T17:12:19.297Z app-version 版本 v2.7.0
+2026-12-27T17:12:19.686Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T17:12:21.199Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T17:12:21.446Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:21.669Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T17:12:21.898Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:12:22.462Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T17:12:22.694Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:12:22.945Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T17:12:23.660Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:12:23.923Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T17:12:24.156Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:12:24.397Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T17:12:24.777Z arrival-batch 2
+2026-12-27T17:12:24.779Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T17:12:25.042Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:25.205Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T17:12:25.465Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:25.642Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T17:12:26.272Z objective-start page-objective/obj1/100
+2026-12-27T17:12:26.274Z batch-switch-pick {"batch":"2","first3":["R221024","R231033","R231035"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T17:12:26.431Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:26.662Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T17:12:27.129Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:27.316Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T17:12:27.909Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T17:12:27.912Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:28.275Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T17:12:29.279Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T17:12:29.799Z next-paper-1 obj2
+2026-12-27T17:12:29.958Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:30.456Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T17:12:30.458Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:30.762Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T17:12:31.229Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T17:12:31.499Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T17:12:32.944Z subjective-start page-subjective/subj/6
+2026-12-27T17:12:33.471Z law-hits 1
+2026-12-27T17:12:33.660Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:12:34.191Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T17:12:34.299Z subj-checkpoint-A {"opt":"business","answers":["T07"],"idx":0,"qid":"T07","taLen":76,"picked":["T07","RS218-01","T02","T01","T13","T15"]}
+2026-12-27T17:12:34.487Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T17:12:35.417Z subj-checkpoint-C 主观题已交卷
+2026-12-27T17:12:35.679Z subj-checkpoint-D
+2026-12-27T17:12:36.413Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:12:36.579Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T17:12:36.813Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:12:37.033Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T17:12:37.259Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:12:37.894Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T17:12:37.896Z network-external-resources [] -> OK
+2026-12-27T17:12:37.897Z SELFTEST DONE
+2026-12-27T17:17:23.438Z did-finish-load
+2026-12-27T17:17:24.252Z ST called
+2026-12-27T17:17:24.254Z selftest start
+2026-12-27T17:17:25.162Z app-version 版本 v2.7.0
+2026-12-27T17:17:25.354Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T17:17:26.475Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T17:17:26.709Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:26.828Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T17:17:27.550Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:17:27.660Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T17:17:27.879Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:17:28.490Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T17:17:28.709Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:17:28.860Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T17:17:29.087Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T17:17:29.223Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T17:17:29.609Z arrival-batch 2
+2026-12-27T17:17:29.610Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T17:17:29.880Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:30.069Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T17:17:30.332Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:30.444Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T17:17:31.073Z objective-start page-objective/obj1/100
+2026-12-27T17:17:31.074Z batch-switch-pick {"batch":"2","first3":["R231040","R221024","R221026"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T17:17:31.230Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:31.641Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T17:17:32.080Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:32.713Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T17:17:33.079Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T17:17:33.081Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:33.424Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T17:17:34.427Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T17:17:34.947Z next-paper-1 obj2
+2026-12-27T17:17:35.106Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:35.894Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T17:17:35.897Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:36.215Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T17:17:36.682Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T17:17:36.804Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T17:17:38.276Z subjective-start page-subjective/subj/6
+2026-12-27T17:17:38.811Z law-hits 1
+2026-12-27T17:17:38.999Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T17:17:39.512Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T17:17:39.624Z subj-checkpoint-A {"opt":"business","answers":["RS219-01"],"idx":0,"qid":"RS219-01","taLen":76,"picked":["RS219-01","RS219-04","RS219-02","RS219-03","RS219-06","RS219-05"]}
+2026-12-27T17:17:39.811Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T17:17:40.741Z subj-checkpoint-C 主观题已交卷
+2026-12-27T17:17:41.002Z subj-checkpoint-D
+2026-12-27T17:17:41.740Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:17:41.843Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T17:17:42.069Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:17:42.596Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T17:17:42.818Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T17:17:42.956Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T17:17:42.958Z network-external-resources [] -> OK
+2026-12-27T17:17:42.959Z SELFTEST DONE
+2026-12-27T18:07:24.962Z did-finish-load
+2026-12-27T18:07:25.767Z ST called
+2026-12-27T18:07:25.768Z selftest start
+2026-12-27T18:07:26.680Z app-version 版本 v2.8.0
+2026-12-27T18:07:26.951Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T18:07:27.599Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T18:07:28.331Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:28.543Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T18:07:28.763Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T18:07:29.322Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T18:07:29.545Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T18:07:29.699Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T18:07:29.916Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T18:07:30.118Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T18:07:30.337Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T18:07:30.526Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T18:07:30.903Z arrival-batch 2
+2026-12-27T18:07:30.904Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T18:07:31.171Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:31.393Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T18:07:31.656Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:31.791Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T18:07:32.423Z objective-start page-objective/obj1/100
+2026-12-27T18:07:32.424Z batch-switch-pick {"batch":"2","first3":["R221042","R231035","R231006"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T18:07:32.582Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:32.734Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T18:07:33.171Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:33.475Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T18:07:33.806Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T18:07:33.811Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:34.543Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T18:07:35.607Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T18:07:36.131Z next-paper-1 obj2
+2026-12-27T18:07:36.293Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:37.191Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T18:07:37.193Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:37.481Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T18:07:37.939Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T18:07:38.225Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T18:07:39.666Z subjective-start page-subjective/subj/6
+2026-12-27T18:07:40.189Z law-hits 1
+2026-12-27T18:07:40.378Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T18:07:40.502Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T18:07:40.615Z subj-checkpoint-A {"opt":"business","answers":["RS221-01"],"idx":0,"qid":"RS221-01","taLen":76,"picked":["RS221-01","RS221-03","RS221-02","RS221-04","RS221-05","RS221-06"]}
+2026-12-27T18:07:40.806Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T18:07:41.744Z subj-checkpoint-C 主观题已交卷
+2026-12-27T18:07:42.010Z subj-checkpoint-D
+2026-12-27T18:07:43.031Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T18:07:43.179Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T18:07:43.400Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T18:07:44.010Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T18:07:44.234Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T18:07:44.418Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T18:07:44.420Z network-external-resources [] -> OK
+2026-12-27T18:07:44.420Z SELFTEST DONE
+2026-12-27T19:08:43.114Z did-finish-load
+2026-12-27T19:08:43.919Z ST called
+2026-12-27T19:08:43.920Z selftest start
+2026-12-27T19:08:44.835Z app-version 版本 v2.9.0
+2026-12-27T19:08:45.075Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T19:08:46.170Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T19:08:46.409Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:08:47.027Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T19:08:47.257Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:08:47.427Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T19:08:48.087Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:08:48.240Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T19:08:48.461Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:08:49.036Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T19:08:49.255Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:08:49.390Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T19:08:49.763Z arrival-batch 2
+2026-12-27T19:08:49.764Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T19:08:50.020Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:08:50.558Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T19:08:50.826Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:08:50.934Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T19:08:51.549Z objective-start page-objective/obj1/100
+2026-12-27T19:08:51.550Z batch-switch-pick {"batch":"2","first3":["R231043","R221023","R231048"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T19:08:51.706Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:08:51.856Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T19:08:52.283Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:08:52.387Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T19:08:53.195Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T19:08:53.196Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:08:53.499Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T19:08:54.451Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T19:08:54.969Z next-paper-1 obj2
+2026-12-27T19:08:55.126Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:08:55.617Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T19:08:55.620Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:08:56.355Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T19:08:56.820Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T19:08:57.365Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T19:08:58.821Z subjective-start page-subjective/subj/6
+2026-12-27T19:08:59.351Z law-hits 1
+2026-12-27T19:08:59.540Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:09:00.060Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T19:09:00.167Z subj-checkpoint-A {"opt":"business","answers":["RS221-01"],"idx":0,"qid":"RS221-01","taLen":76,"picked":["RS221-01","RS224-02","RS224-01","RS224-03","RS224-04","RS224-05"]}
+2026-12-27T19:09:00.357Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T19:09:01.294Z subj-checkpoint-C 主观题已交卷
+2026-12-27T19:09:01.559Z subj-checkpoint-D
+2026-12-27T19:09:02.302Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:09:02.419Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T19:09:02.648Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:09:03.186Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T19:09:03.402Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:09:03.549Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T19:09:03.550Z network-external-resources [] -> OK
+2026-12-27T19:09:03.551Z SELFTEST DONE
+2026-12-27T19:26:22.915Z did-finish-load
+2026-12-27T19:26:23.732Z ST called
+2026-12-27T19:26:23.733Z selftest start
+2026-12-27T19:26:24.650Z app-version 版本 v3.0.0
+2026-12-27T19:26:24.863Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T19:26:25.458Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T19:26:25.706Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:25.862Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T19:26:26.083Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:26:26.217Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T19:26:26.444Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:26:26.638Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T19:26:26.866Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:26:27.452Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T19:26:27.671Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:26:27.850Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T19:26:28.714Z arrival-batch 2
+2026-12-27T19:26:28.716Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T19:26:28.980Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:29.508Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T19:26:29.764Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:29.908Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T19:26:30.529Z objective-start page-objective/obj1/100
+2026-12-27T19:26:30.530Z batch-switch-pick {"batch":"2","first3":["R231002","R231006","R231040"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T19:26:30.699Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:31.107Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T19:26:31.546Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:32.148Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T19:26:32.523Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T19:26:32.525Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:33.171Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T19:26:34.203Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T19:26:34.727Z next-paper-1 obj2
+2026-12-27T19:26:34.889Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:35.360Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T19:26:35.363Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:35.657Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T19:26:36.113Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T19:26:36.240Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T19:26:37.683Z subjective-start page-subjective/subj/6
+2026-12-27T19:26:38.210Z law-hits 1
+2026-12-27T19:26:38.403Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:26:38.536Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T19:26:38.643Z subj-checkpoint-A {"opt":"business","answers":["RS221-01"],"idx":0,"qid":"RS221-01","taLen":76,"picked":["RS221-01","RS221-03","RS221-04","RS221-02","RS221-05","RS221-06"]}
+2026-12-27T19:26:38.835Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T19:26:39.775Z subj-checkpoint-C 主观题已交卷
+2026-12-27T19:26:40.041Z subj-checkpoint-D
+2026-12-27T19:26:40.779Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:26:40.895Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T19:26:41.113Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:26:41.231Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T19:26:41.460Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:26:41.987Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T19:26:41.988Z network-external-resources [] -> OK
+2026-12-27T19:26:41.989Z SELFTEST DONE
+2026-12-27T19:40:00.889Z did-finish-load
+2026-12-27T19:40:01.696Z ST called
+2026-12-27T19:40:01.697Z selftest start
+2026-12-27T19:40:02.614Z app-version 版本 v3.0.1
+2026-12-27T19:40:02.620Z bank-hygiene OK scanned=801 hits=0
+2026-12-27T19:40:03.282Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T19:40:04.324Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T19:40:04.553Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:04.668Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T19:40:05.382Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:40:05.490Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T19:40:05.714Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:40:06.325Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T19:40:06.556Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:40:06.716Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T19:40:06.949Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:40:07.080Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T19:40:07.466Z arrival-batch 2
+2026-12-27T19:40:07.468Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T19:40:07.736Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:07.904Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T19:40:08.161Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:08.313Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T19:40:08.938Z objective-start page-objective/obj1/100
+2026-12-27T19:40:08.939Z batch-switch-pick {"batch":"2","first3":["R231039","R251001","R231009"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T19:40:09.097Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:09.270Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T19:40:09.711Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:09.868Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T19:40:10.560Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T19:40:10.562Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:10.880Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T19:40:12.081Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T19:40:12.597Z next-paper-1 obj2
+2026-12-27T19:40:12.757Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:13.312Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T19:40:13.314Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:13.648Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T19:40:14.114Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T19:40:14.253Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T19:40:15.688Z subjective-start page-subjective/subj/6
+2026-12-27T19:40:16.233Z law-hits 1
+2026-12-27T19:40:16.426Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:40:16.560Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T19:40:16.679Z subj-checkpoint-A {"opt":"business","answers":["RS220-01"],"idx":0,"qid":"RS220-01","taLen":76,"picked":["RS220-01","RS223-05","RS223-02","RS223-01","RS223-03","RS223-04"]}
+2026-12-27T19:40:16.870Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T19:40:17.814Z subj-checkpoint-C 主观题已交卷
+2026-12-27T19:40:18.081Z subj-checkpoint-D
+2026-12-27T19:40:18.819Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:40:18.921Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T19:40:19.600Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:40:19.709Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T19:40:19.933Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:40:20.068Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T19:40:20.069Z network-external-resources [] -> OK
+2026-12-27T19:40:20.070Z SELFTEST DONE
+2026-12-27T19:52:44.129Z did-finish-load
+2026-12-27T19:52:44.938Z ST called
+2026-12-27T19:52:44.938Z selftest start
+2026-12-27T19:52:45.842Z app-version 版本 v3.0.2
+2026-12-27T19:52:45.847Z bank-hygiene OK scanned=802 hits=0
+2026-12-27T19:52:46.038Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T19:52:46.942Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T19:52:47.188Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:47.800Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T19:52:48.014Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:52:48.121Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T19:52:48.348Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:52:48.856Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T19:52:49.070Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:52:49.217Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T19:52:49.436Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T19:52:49.570Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T19:52:49.956Z arrival-batch 2
+2026-12-27T19:52:49.957Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T19:52:50.213Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:50.394Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T19:52:50.657Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:50.772Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T19:52:51.386Z objective-start page-objective/obj1/100
+2026-12-27T19:52:51.388Z batch-switch-pick {"batch":"2","first3":["R232005","R231026","R251016"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T19:52:51.545Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:51.713Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T19:52:52.140Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:52.456Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T19:52:52.830Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T19:52:52.833Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:53.550Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T19:52:54.592Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T19:52:55.105Z next-paper-1 obj2
+2026-12-27T19:52:55.264Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:55.786Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T19:52:55.788Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:56.123Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T19:52:56.591Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T19:52:56.759Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T19:52:58.203Z subjective-start page-subjective/subj/6
+2026-12-27T19:52:58.734Z law-hits 1
+2026-12-27T19:52:58.922Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T19:52:59.092Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T19:52:59.204Z subj-checkpoint-A {"opt":"business","answers":["RS223-06"],"idx":0,"qid":"RS223-06","taLen":76,"picked":["RS223-06","RS223-05","RS223-01","RS223-02","RS223-03","RS223-04"]}
+2026-12-27T19:52:59.390Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T19:53:00.325Z subj-checkpoint-C 主观题已交卷
+2026-12-27T19:53:00.581Z subj-checkpoint-D
+2026-12-27T19:53:01.329Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:53:01.427Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T19:53:01.646Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:53:01.777Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T19:53:01.994Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T19:53:02.510Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T19:53:02.511Z network-external-resources [] -> OK
+2026-12-27T19:53:02.512Z SELFTEST DONE
+2026-12-27T20:02:19.062Z did-finish-load
+2026-12-27T20:02:19.875Z ST called
+2026-12-27T20:02:19.876Z selftest start
+2026-12-27T20:02:20.789Z app-version 版本 v3.1.0
+2026-12-27T20:02:20.795Z bank-hygiene OK scanned=802 hits=0
+2026-12-27T20:02:20.981Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T20:02:22.086Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T20:02:22.321Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:22.453Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T20:02:22.680Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T20:02:22.799Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T20:02:23.020Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T20:02:23.708Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T20:02:23.927Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T20:02:24.162Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T20:02:24.815Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T20:02:25.021Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T20:02:25.404Z arrival-batch 2
+2026-12-27T20:02:25.406Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T20:02:25.669Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:25.819Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T20:02:26.078Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:26.258Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T20:02:26.877Z objective-start page-objective/obj1/100
+2026-12-27T20:02:26.879Z batch-switch-pick {"batch":"2","first3":["R231042","R232006","R221003"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T20:02:27.046Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:27.255Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T20:02:27.695Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:27.900Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T20:02:28.338Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T20:02:28.342Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:28.818Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T20:02:29.917Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T20:02:30.445Z next-paper-1 obj2
+2026-12-27T20:02:30.603Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:31.128Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T20:02:31.130Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:31.432Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T20:02:31.889Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T20:02:32.033Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T20:02:33.485Z subjective-start page-subjective/subj/6
+2026-12-27T20:02:34.028Z law-hits 1
+2026-12-27T20:02:34.216Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T20:02:34.706Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T20:02:34.820Z subj-checkpoint-A {"opt":"business","answers":["RS221-01"],"idx":0,"qid":"RS221-01","taLen":76,"picked":["RS221-01","RS221-02","RS221-03","RS221-04","RS221-05","RS221-06"]}
+2026-12-27T20:02:35.007Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T20:02:35.925Z subj-checkpoint-C 主观题已交卷
+2026-12-27T20:02:36.187Z subj-checkpoint-D
+2026-12-27T20:02:37.401Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T20:02:37.543Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T20:02:37.759Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T20:02:38.399Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T20:02:38.625Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T20:02:38.824Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T20:02:38.826Z network-external-resources [] -> OK
+2026-12-27T20:02:38.827Z SELFTEST DONE
+2026-12-27T21:56:57.069Z did-finish-load
+2026-12-27T21:56:57.882Z ST called
+2026-12-27T21:56:57.883Z selftest start
+2026-12-27T21:56:58.800Z app-version 版本 v3.1.1
+2026-12-27T21:56:58.811Z bank-hygiene OK scanned=1183 hits=0
+2026-12-27T21:56:59.436Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T21:57:00.595Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T21:57:00.850Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:01.362Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T21:57:01.582Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T21:57:01.697Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T21:57:01.915Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T21:57:02.029Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T21:57:02.245Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T21:57:02.408Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T21:57:02.628Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T21:57:02.766Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T21:57:03.146Z arrival-batch 2
+2026-12-27T21:57:03.148Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T21:57:03.402Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:03.909Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T21:57:04.166Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:04.279Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T21:57:04.897Z objective-start page-objective/obj1/100
+2026-12-27T21:57:04.898Z batch-switch-pick {"batch":"2","first3":["RI241039","R221028","R221016"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T21:57:05.055Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:05.172Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T21:57:05.628Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:06.039Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T21:57:06.381Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T21:57:06.384Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:07.130Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T21:57:08.163Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T21:57:08.685Z next-paper-1 obj2
+2026-12-27T21:57:08.844Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:09.332Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T21:57:09.334Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:09.662Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T21:57:10.119Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T21:57:10.281Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T21:57:11.747Z subjective-start page-subjective/subj/6
+2026-12-27T21:57:12.551Z law-hits 1
+2026-12-27T21:57:12.740Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:57:12.923Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T21:57:13.034Z subj-checkpoint-A {"opt":"business","answers":["RS224-06"],"idx":0,"qid":"RS224-06","taLen":76,"picked":["RS224-06","RS224-03","RS224-01","RS224-02","RS224-04","RS224-05"]}
+2026-12-27T21:57:13.220Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T21:57:14.161Z subj-checkpoint-C 主观题已交卷
+2026-12-27T21:57:14.414Z subj-checkpoint-D
+2026-12-27T21:57:15.153Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T21:57:15.282Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T21:57:15.497Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T21:57:15.647Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T21:57:15.876Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T21:57:16.023Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T21:57:16.025Z network-external-resources [] -> OK
+2026-12-27T21:57:16.026Z SELFTEST DONE
+2026-12-27T21:59:35.522Z did-finish-load
+2026-12-27T21:59:36.330Z ST called
+2026-12-27T21:59:36.331Z selftest start
+2026-12-27T21:59:37.237Z app-version 版本 v3.1.1
+2026-12-27T21:59:37.245Z bank-hygiene OK scanned=1183 hits=0
+2026-12-27T21:59:37.247Z bank-id-unique OK ids=1183 dupIds=0
+2026-12-27T21:59:37.604Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-27T21:59:38.199Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-27T21:59:38.441Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:38.610Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-27T21:59:38.833Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T21:59:38.973Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-27T21:59:39.196Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T21:59:39.377Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-27T21:59:39.603Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T21:59:40.697Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-27T21:59:40.927Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-27T21:59:41.166Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-27T21:59:41.926Z arrival-batch 2
+2026-12-27T21:59:41.927Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-27T21:59:42.195Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:42.719Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-27T21:59:42.976Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:43.154Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-27T21:59:43.789Z objective-start page-objective/obj1/100
+2026-12-27T21:59:43.791Z batch-switch-pick {"batch":"2","first3":["R231013","RI241011","R221006"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-27T21:59:43.948Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:44.115Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-27T21:59:44.569Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:44.824Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-27T21:59:45.211Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-27T21:59:45.215Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:45.597Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-27T21:59:46.539Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-27T21:59:47.064Z next-paper-1 obj2
+2026-12-27T21:59:47.225Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:47.698Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-27T21:59:47.701Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:48.429Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-27T21:59:48.895Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-27T21:59:49.471Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-27T21:59:50.916Z subjective-start page-subjective/subj/6
+2026-12-27T21:59:51.447Z law-hits 1
+2026-12-27T21:59:51.639Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-27T21:59:51.784Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-27T21:59:51.891Z subj-checkpoint-A {"opt":"business","answers":["RS220-01"],"idx":0,"qid":"RS220-01","taLen":76,"picked":["RS220-01","RS218-01","RS220-04","RS225-04","RS224-04","RS223-04"]}
+2026-12-27T21:59:52.082Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-27T21:59:53.011Z subj-checkpoint-C 主观题已交卷
+2026-12-27T21:59:53.263Z subj-checkpoint-D
+2026-12-27T21:59:54.307Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T21:59:54.418Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-27T21:59:54.636Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T21:59:55.255Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-27T21:59:55.470Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-27T21:59:55.620Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-27T21:59:55.622Z network-external-resources [] -> OK
+2026-12-27T21:59:55.623Z SELFTEST DONE
+2026-12-28T02:48:42.683Z did-finish-load
+2026-12-28T02:48:43.498Z ST called
+2026-12-28T02:48:43.499Z selftest start
+2026-12-28T02:48:44.412Z app-version 版本 v3.1.1
+2026-12-28T02:48:44.420Z bank-hygiene OK scanned=1188 hits=0
+2026-12-28T02:48:44.422Z bank-id-unique OK ids=1188 dupIds=0
+2026-12-28T02:48:44.647Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\01-G2-首次运行环境自检页.png
+2026-12-28T02:48:45.232Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\02-G4-程序内使用说明.png
+2026-12-28T02:48:45.512Z viewport 1024x768-入场候考 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:45.761Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\03-1024x768-入场候考.png
+2026-12-28T02:48:46.006Z viewport 1280x720-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-28T02:48:46.227Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\04-1280x720-入场候考.png
+2026-12-28T02:48:46.492Z viewport 1366x768-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-28T02:48:46.763Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\05-1366x768-入场候考.png
+2026-12-28T02:48:47.052Z viewport 1440x900-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-28T02:48:47.326Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\06-1440x900-入场候考.png
+2026-12-28T02:48:47.600Z viewport 1920x1080-入场候考 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=[] -> OK
+2026-12-28T02:48:47.781Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\07-1920x1080-入场候考.png
+2026-12-28T02:48:48.167Z arrival-batch 2
+2026-12-28T02:48:48.169Z batch-switch-window OK 本场模拟时间轴：客观题模拟 · 第 2 批次（9 月 13 日）第 2 批次 · 试卷一 9:00–12:00 · 入场窗口 8:15–9:30；下午场试卷二 14:30–17:3
+2026-12-28T02:48:48.434Z viewport 1024x768-登录 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:48.682Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\08-1024x768-登录.png
+2026-12-28T02:48:48.957Z viewport 1024x768-系统等待 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:49.325Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\09-1024x768-系统等待.png
+2026-12-28T02:48:49.980Z objective-start page-objective/obj1/100
+2026-12-28T02:48:49.983Z batch-switch-pick {"batch":"2","first3":["R231005","R221038","R221043"],"total":100,"types":{"single":50,"multi":35,"indef":15}}
+2026-12-28T02:48:50.144Z viewport 1024x768-试卷一 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:50.427Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\10-1024x768-折叠题号栏-试卷一.png
+2026-12-28T02:48:50.912Z viewport 1024x768-试卷一-多选标记 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:51.133Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\11-1024x768-试卷一-多选标记.png
+2026-12-28T02:48:51.638Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\12-试卷一-交卷第一次确认.png
+2026-12-28T02:48:51.643Z viewport 试卷一-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:52.057Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\13-试卷一-交卷第二次确认.png
+2026-12-28T02:48:53.181Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\14-F6-午休等待页.png
+2026-12-28T02:48:53.740Z next-paper-1 obj2
+2026-12-28T02:48:53.901Z viewport 1280x720-试卷二 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:54.555Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\15-试卷二-交卷第一次确认.png
+2026-12-28T02:48:54.561Z viewport 试卷二-交卷第一次确认 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:55.008Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\16-试卷二-交卷第二次确认.png
+2026-12-28T02:48:55.477Z obj2-end-modal 试卷二已交卷 | 结束本场
+2026-12-28T02:48:55.663Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\17-F7-试卷二交卷-客观题结束.png
+2026-12-28T02:48:57.124Z subjective-start page-subjective/subj/6
+2026-12-28T02:48:57.665Z law-hits 1
+2026-12-28T02:48:57.856Z viewport 1024x768-主观题 scrollWidth=1011 clientWidth=1011 bodyScroll=1011 offscreenButtons=[] -> OK
+2026-12-28T02:48:58.152Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\18-1024x768-主观题-字数与法条左栏.png
+2026-12-28T02:48:58.262Z subj-checkpoint-A {"opt":"business","answers":["RS224-06"],"idx":0,"qid":"RS224-06","taLen":76,"picked":["RS224-06","RS224-01","RS224-03","RS224-02","RS224-04","RS224-05"]}
+2026-12-28T02:48:58.448Z subj-checkpoint-B 按《国家统一法律职业资格考试应试规则》，考试结束前 60 分钟内方可交卷离开考场。当前距本场结束超过 60 分钟，正式考试不能提前交卷。如需练习提前结束，请到候
+2026-12-28T02:48:59.376Z subj-checkpoint-C 主观题已交卷
+2026-12-28T02:48:59.637Z subj-checkpoint-D
+2026-12-28T02:49:00.394Z viewport 1024x768-成绩记录 scrollWidth=1013 clientWidth=1013 bodyScroll=1013 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-28T02:49:00.660Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\19-1024x768-成绩记录.png
+2026-12-28T02:49:00.901Z viewport 1280x720-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-28T02:49:01.173Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\20-1280x720-成绩记录.png
+2026-12-28T02:49:01.409Z viewport 1440x900-成绩记录 scrollWidth=1221 clientWidth=1221 bodyScroll=1221 offscreenButtons=["返回首页","清空本机记录"] -> OK
+2026-12-28T02:49:01.620Z shot D:\Users\huawei\.minimax\bunny\spaces\法考全真模拟器调研-dde64f0a-cdae-49a3-856f-9c7416e3e615\artifacts\2fbe2384-法考全真机考模拟器\tests\selftest\21-1440x900-成绩记录.png
+2026-12-28T02:49:01.623Z network-external-resources [] -> OK
+2026-12-28T02:49:01.624Z SELFTEST DONE

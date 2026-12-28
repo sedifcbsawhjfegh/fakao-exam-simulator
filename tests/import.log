@@ -1,0 +1,110 @@
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE
+select-page {"active":"page-subject-select","papers":3}
+BAD-FORMAT 导入失败：文件中未找到有效题目：每题需包含 stem（题干）字段，或按 A./B./ANS: 文本格式编写。
+shot G6-导入格式错误提示
+EMPTY-FILE 导入失败：文件为空，请选择包含题目的 JSON 或文本文件。
+shot G6-导入空文件提示
+GOOD-FORMAT 已解析 4 道题目，点击「导入并进入」开始考试。
+shot G6-导入成功提示
+IMPORTED-EXAM {"paper":"用户导入题库","count":4,"first":"甲已满十六周岁，实施盗窃行为，关于其刑事责任能力，下列说法正","tag":"用户导入（示例题之外的自有题库）"}
+shot G6-导入题开始考试
+IMPORT DONE

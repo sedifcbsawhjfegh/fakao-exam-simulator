@@ -1,0 +1,410 @@
+
+
+
+<!-- 首次运行环境自检 -->
+<div id="page-envcheck" class="page active">
+  <div class="card">
+    <h1>环境自检</h1>
+    <p class="small">首次运行自动检查本机考试环境；本页仅显示一次，发现问题会以红字提示但不影响进入候考。</p>
+    <table class="history-table" id="envcheck-table" style="margin:12px 0">
+      <tr><th style="width:30%">检查项</th><th style="width:50%">结果</th><th style="width:20%">状态</th></tr>
+    </table>
+    <div id="envcheck-warn" class="warn hide"></div>
+    <div class="btn-group">
+      <button class="btn primary" id="envcheck-go">环境正常，进入候考</button>
+    </div>
+  </div>
+</div>
+
+<!-- 入场候考 -->
+<div id="page-arrival" class="page">
+  <div class="card">
+    <h1>国家统一法律职业资格考试 · 机考模拟系统</h1>
+    <div class="tip">本程序为本地离线模拟器，双击即用、断网可用、零外链。内置题库含法考<b>真题（回忆版）878 道</b>（客观题 2022–2025 年 828 道 + 主观题 2018–2025 年 50 道，逐题标注年份、卷别与来源）和自编<b>示例题 310 道（非真题）</b>，均不构成官方题库；法条内容摘自国家法律法规数据库（flk.npc.gov.cn）等公开文本。</div>
+    <div class="mode-switch" id="mode-switch">
+      <b>训练模式：</b>
+      <button class="btn primary" id="mode-exam" type="button">全真模拟（交卷后不显示答案与成绩）</button>
+      <button class="btn" id="mode-practice" type="button">练习复盘（交卷后显示解析与成绩记录）</button>
+      <span class="small" id="mode-note">全真模拟：交卷后不显示答案与成绩；练习复盘：交卷后显示解析与成绩记录。</span>
+    </div>
+    <div class="section-title">选择考试入口</div>
+    <div class="btn-group">
+      <button class="btn primary" id="start-objective" type="button" style="min-width:230px">客观题模拟（两卷·含午休）</button>
+      <button class="btn primary" id="start-subjective" type="button" style="min-width:230px">主观题模拟（单独一场）</button>
+    </div>
+    <p class="small" id="batch-note" style="margin:8px 0 2px">当前模拟批次：<select id="arrival-batch" style="width:auto"><option value="1">第 1 批次（9 月 12 日）</option><option value="2">第 2 批次（9 月 13 日）</option></select>　（两批次抽不同题；同一批次每次进入在批次池内随机抽题）</p>
+    <div class="tip" id="arrival-window-note"></div>
+    <details id="candidate-notice" class="notice-fold">
+      <summary>考生须知（入场核验 · 考试安排 · 合格线）</summary>
+      <ol style="font-size:13px;line-height:1.9">
+        <li><b>入场核验</b>：凭本人有效居民身份证原件和纸质准考证进入考场，两证缺一不可；须完成人脸识别及身份核验。</li>
+        <li><b>安检与物品管理</b>：除身份证、准考证外，严禁携带手机、智能手表、智能手环、蓝牙耳机、计算器等电子、通信、计算、存储设备及文字资料进入考场。</li>
+        <li><b>开考时限</b>：开考 <b>30 分钟</b>后禁止进入考场；入场后若在开考前离开考场，再次进入时须重新进行身份核验。每场考试未经过安检通道检录的，视为缺考。</li>
+        <li><b>对号入座</b>：核对考试机屏幕显示的本人信息（姓名、身份证号、准考证号、签到照片等），如有不符立即向监考员报告。</li>
+        <li><b>等待开考</b>：监考员宣布考试开始前，请勿擅自操作键盘、鼠标。考试用笔与草稿纸由考点统一发放，草稿纸每人限量发放、用完不补。</li>
+      </ol>
+      <div class="tip" id="exam-schedule-note">考试安排（2026年度公告）：客观题分两批次，<b>第 1 批次 9 月 12 日</b>、<b>第 2 批次 9 月 13 日</b>，考生只参加其中一个批次；每批次上午 <b>试卷一 9:00–12:00</b>（180 分钟）、下午 <b>试卷二 14:30–17:30</b>（180 分钟），两卷之间为午休；<b>主观题为另一天单独一场</b>（10 月 18 日 9:00–13:00，240 分钟），仅客观题成绩合格人员可参加。</div>
+      <p class="small" style="margin:6px 0 2px">客观题两卷合计 300 分，全国统一合格线 180 分；主观题满分 180 分，全国统一合格线 108 分（放宽地区另定）。</p>
+    </details>
+    <div class="btn-group" style="margin-top:6px">
+      <a class="btn" href="#" id="to-select" style="display:none">导入题库 / 自选科目</a>
+      <a class="btn" href="#" id="to-drill" style="display:none">专项练习</a>
+      <button class="btn" id="to-wrongbook" style="display:none">错题本</button>
+      <a class="btn" href="#" id="to-history" style="display:none">成绩记录（练习复盘）</a>
+      <button class="btn" id="quit-app" style="display:none">退出程序</button>
+    </div>
+    <p class="footer-note">仅供个人备考练习使用，与司法部官方机考系统无关。　<a href="#" id="open-help" style="color:#2a5db0">使用说明</a>　<span class="small" id="app-version">版本 v3.1.1</span></p>
+  </div>
+  <div class="card" id="arrival-history" style="display:none">
+    <div class="section-title">本机成绩记录</div>
+    <div id="history-box" class="small">暂无记录</div>
+  </div>
+</div>
+
+<!-- 登录 -->
+<div id="page-login" class="page">
+  <div class="card">
+    <h1 id="login-title">考生登录</h1>
+    <p class="small" id="login-track-note">进入答题系统后，请根据提示输入准考证号和身份证号，点击「登录」按钮进入系统等待界面。</p>
+    <label>准考证号 <input type="text" id="login-zh" placeholder="例如：12345678" maxlength="20"></label>
+    <label>身份证号 <input type="text" id="login-sfz" placeholder="例如：110101199001010015" maxlength="20"></label>
+    <label id="login-batch-row">考试批次（模拟选择）
+      <select id="login-batch" style="max-width:280px">
+        <option value="1">第 1 批次（9 月 12 日）</option>
+        <option value="2">第 2 批次（9 月 13 日）</option>
+      </select>
+    </label>
+    <p class="small" id="login-batch-fixed" style="display:none">考试批次：不适用（主观题为单独一场）</p>
+    <p class="small">准考证号按报名后准考证所载号码输入（8–18 位数字）；身份证号为 18 位有效居民身份证号（第 18 位校验位须正确）。不想手输可点下面的「一键填入示例账号」。</p>
+    <div class="btn-group" style="justify-content:center">
+      <a class="btn" href="#" id="back-to-arrival">返回</a>
+      <a class="btn primary" href="#" id="do-login" style="min-width:110px;text-align:center">登录</a>
+      <button class="btn" type="button" id="fill-sample" title="自动填入示例准考证号与身份证号">一键填入示例账号</button>
+    </div>
+    <p class="small" id="sample-account-note" style="text-align:center">示例账号：准考证号 <b>12345678</b> / 身份证号 <b>110101199001010015</b>（也可点「一键填入示例账号」自动填好）</p>
+    <div id="login-err" class="warn hide" style="text-align:center">准考证号或身份证号错误，请重新输入。</div>
+    <p class="footer-note" style="text-align:center">示例账号校验位按 GB 11643-1999 计算；任意符合格式的号码均可登录本模拟器。</p>
+  </div>
+</div>
+
+<!-- 系统等待界面 -->
+<div id="page-waiting" class="page">
+  <div class="card">
+    <h1>系统等待界面</h1>
+    <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+      <div class="photo large" id="wait-photo" title="点击获取最新签到照片">签到照片<br>点击刷新</div>
+      <div>
+        <div>姓名：<b id="wait-name"></b></div>
+        <div>身份证号：<span id="wait-sfz"></span></div>
+        <div>准考证号：<span id="wait-zh"></span></div>
+        <div>考试批次：<span id="wait-batch"></span>　考试日期：<span id="wait-date"></span></div>
+        <div>考点名称：<span id="wait-school"></span></div>
+        <div>考场名称：<span id="wait-room"></span>　座位号：<span id="wait-seat"></span></div>
+        <div class="small">点击照片可获取最新签到照片及更多考生信息。</div>
+      </div>
+    </div>
+    <hr>
+    <p class="small" id="wait-subject-compose">本卷考查科目（2026 年度公告）：试卷一：习近平法治思想、法理学、宪法、中国法律史、国际法、司法制度和法律职业道德、刑法、刑事诉讼法、行政法与行政诉讼法；试卷二：民法、知识产权法、商法、经济法、环境资源法、劳动与社会保障法、国际私法、国际经济法、民事诉讼法（含仲裁制度）；主观题：习近平法治思想、法理学、宪法、刑法、刑事诉讼法、民法、商法、民事诉讼法（含仲裁制度）、行政法与行政诉讼法、司法制度和法律职业道德（含一道行政法/商法选作题）。</p>
+    <p class="small">请利用考前等待时间认真阅读考试重要提示（包括考生须知和操作说明）。</p>
+    <div class="btn-group" style="margin-top:0">
+      <button class="btn primary" data-tab="need">考生须知</button>
+      <button class="btn" data-tab="rule">应试规则</button>
+      <button class="btn" data-tab="ops">操作说明</button>
+    </div>
+    <div id="tab-need" class="tab-panel"></div>
+    <div id="tab-rule" class="tab-panel hide"></div>
+    <div id="tab-ops" class="tab-panel hide"></div>
+    <div class="checkbox-row">
+      <input type="checkbox" id="agree-check">
+      <label for="agree-check" style="margin:0">我已阅读并同意以上应试人员须知、应试规则与操作说明</label>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="wait-back">返回首页</button>
+      <button class="btn primary" id="enter-exam" disabled>进入考试</button>
+    </div>
+    <p class="footer-note">考试开始后，系统将自动进入考生答题界面。</p>
+  </div>
+</div>
+
+<!-- 科目/场次选择 -->
+<div id="page-subject-select" class="page">
+  <div class="card">
+    <h1>导入题库 / 自选科目（练习用）</h1>
+    <p class="small">这里是练习用的自选入口：可直接选试卷一、试卷二、主观题或导入自己的题库。正式流程请从候考页「客观题模拟」「主观题模拟」进入。客观题每卷 180 分钟（上午 9:00–12:00、下午 14:30–17:30，两卷间午休）；主观题单独一场 240 分钟（9:00–13:00）。客观题库 744 题（试卷一 348 = 真题回忆版 200 + 示例题 148；试卷二 396 = 真题回忆版 247 + 示例题 149）、主观题题库 58 题（真题回忆版 45 = 2018–2025 年，示例题 13）、电子法条全文 20 部法律按法律分文件（另附国际公约摘录 2 条，待人工核实）；题目逐题标注「真题（回忆版）」（客观题 2022 / 2023 / 2025 年、主观题 2018–2025 年考生回忆版，来源独角兽教育 / 233网校 / 厚大法考 / 法考锦鲤 / 法考别老师 / 大隐法考 / 老蔡 / 济南市中法院 / 人人文库 2022 主观题文档 / 头条个人整理（2025 第二批））或「示例题（非真题）」。</p>
+    <div id="paper-list" class="btn-group" style="flex-direction:column;gap:8px"></div>
+    <hr>
+    <div class="section-title">导入自己的题库</div>
+    <div class="tip">支持 JSON 文件（格式见发布目录中的 questions.json 示例），或简单文本格式（每题空行分隔，第一行题干，后续行 A./B. 等选项，最后一行 ANS: A,B）。导入后走同一全真流程。</div>
+    <label>选择文件 <input type="file" id="import-file" accept=".json,.txt"></label>
+    <div class="btn-group">
+      <button class="btn" id="import-back">返回首页</button>
+      <button class="btn primary" id="do-import" disabled>导入并进入</button>
+    </div>
+    <div id="import-msg" class="small" style="margin-top:8px"></div>
+  </div>
+</div>
+
+<!-- 客观题答题界面 -->
+<div id="page-objective" class="page">
+  <div class="exam-header" id="obj-header">
+    <div class="center" id="obj-subject">客观题</div>
+    <div class="left">
+      <div class="photo" id="obj-photo" title="点击获取最新签到照片">照片</div>
+      <div class="cand-meta">
+        <div class="cand-name" id="obj-cand-name">考生</div>
+        <div class="small">身份证号：<span id="obj-cand-sfz"></span></div>
+        <div class="small">准考证号：<span id="obj-cand-zh"></span></div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="timer-wrap"><span>剩余时间</span><span class="timer-box" id="obj-timer">03:00:00</span></div>
+      <button class="btn primary" id="obj-submit">交卷</button>
+      <button class="btn collapse-btn" id="obj-collapse">收起标题栏</button>
+    </div>
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <div id="obj-body">
+    <div class="paper-info" id="obj-paper-info"></div>
+    <div class="exam-body">
+      <div class="qnav" id="obj-qnav">
+        <div class="qnav-head"><button class="btn" id="obj-qnav-toggle" title="展开/收起题号栏">收起题号</button></div>
+        <div class="qnav-legend"><span><i class="l-unans"></i>未答</span><span><i class="l-answered"></i>已答</span><span><i class="l-marked"></i>标记</span></div>
+        <div class="qnav-list" id="obj-qlist"></div>
+      </div>
+      <div class="qmain">
+        <div class="qna-area" id="obj-qarea"></div>
+        <div class="nav-bar">
+          <button class="btn" id="obj-prev">上一题</button>
+          <button class="btn" id="obj-next">下一题</button>
+          <button class="btn" id="obj-mark">标记本题</button>
+          <span class="font-ctl">字体：
+            <button class="btn" id="obj-font-down">缩小</button>
+            <button class="btn" id="obj-font-reset">标准</button>
+            <button class="btn" id="obj-font-up">放大</button>
+          </span>
+          <span class="progress" id="obj-progress">已答 0 / 0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 主观题答题界面 -->
+<div id="page-subjective" class="page">
+  <div class="exam-header" id="subj-header">
+    <div class="center" id="subj-subject">主观题</div>
+    <div class="left">
+      <div class="photo" id="subj-photo" title="点击获取最新签到照片">照片</div>
+      <div class="cand-meta">
+        <div class="cand-name" id="subj-cand-name">考生</div>
+        <div class="small">身份证号：<span id="subj-cand-sfz"></span></div>
+        <div class="small">准考证号：<span id="subj-cand-zh"></span></div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="timer-wrap"><span>剩余时间</span><span class="timer-box" id="subj-timer">04:00:00</span></div>
+      <button class="btn primary" id="subj-submit">交卷</button>
+      <button class="btn collapse-btn" id="subj-collapse">收起标题栏</button>
+    </div>
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <div id="subj-body">
+    <div class="paper-info" id="subj-paper-info"></div>
+    <div class="exam-body">
+      <div class="leftcol" id="subj-leftcol">
+        <div class="qnav collapsed" id="subj-qnav">
+          <div class="qnav-head"><button class="btn" id="subj-qnav-toggle" title="展开/收起题号栏">题号</button></div>
+          <div class="qnav-list" id="subj-qlist"></div>
+        </div>
+        <div class="lawpanel" id="subj-lawpanel">
+          <div class="law-head">电子法条查询
+            <button class="btn" id="law-toggle" title="展开/收起法条栏" style="margin-left:auto">收起</button>
+          </div>
+          <div class="law-body">
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              <select id="law-filter" style="max-width:130px"></select>
+              <input type="text" id="law-keyword" placeholder="关键词：正当防卫…" style="flex:1;min-width:110px">
+              <button class="btn" id="law-search-btn">查询</button>
+            </div>
+            <div class="small" id="law-hint" style="margin-top:4px">选择法律列出该法全部条文；输入关键词在全库或所选法律内检索，点击结果展开原文。来源：北大法宝（pkulaw.com）。</div>
+            <div class="law-results" id="law-results"></div>
+          </div>
+        </div>
+      </div>
+      <div class="qmain">
+        <div class="qna-area" id="subj-qarea">
+          <div class="q-legend">题号说明：<b>*</b> 未作答，点击左侧题号可跳转</div>
+          <div id="subj-opt-tabs" style="display:none;margin:6px 0 8px;gap:8px;align-items:center;flex-wrap:wrap">
+            <b>第 5 题选做题（行政法 / 商法二选一，另一题不计分）：</b>
+            <button class="btn" id="subj-opt-admin" type="button">选做 · 行政法</button>
+            <button class="btn" id="subj-opt-business" type="button">选做 · 商法</button>
+            <span class="small" id="subj-opt-hint"></span>
+          </div>
+          <div class="q-tag" id="subj-qtype">案例分析题</div>
+          <span class="q-nonreal" id="subj-kind">示例题（非真题）</span>
+          <div class="subj-stem" id="subj-stem"></div>
+          <div class="small" style="margin:6px 0 4px">作答区（请在此输入你的答案）</div>
+          <div class="subj-hint">支持中文输入法与常用编辑快捷键（Ctrl+A/C/V/X/Z）。</div>
+          <div class="subj-answer-wrap">
+            <textarea class="subj-answer" id="subj-textarea" placeholder="请在此输入作答内容……"></textarea>
+            <div class="char-counter" id="subj-charcount">已输入 0 字</div>
+          </div>
+        </div>
+        <div class="nav-bar">
+          <button class="btn" id="subj-prev">上一题</button>
+          <button class="btn" id="subj-next">下一题</button>
+          <span class="font-ctl">字体：
+            <button class="btn" id="subj-font-down">缩小</button>
+            <button class="btn" id="subj-font-reset">标准</button>
+            <button class="btn" id="subj-font-up">放大</button>
+          </span>
+          <span class="progress" id="subj-progress">已答 0 / 0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 专项练习（练习复盘专用） -->
+<div id="page-drill" class="page">
+  <div class="card">
+    <h1>专项练习</h1>
+    <div class="tip">本页仅在「练习复盘」模式开放；全真模拟模式不显示任何练习入口，保持考场纯粹。题目分「真题（回忆版）」与「示例题（非真题）」，页面逐题标注。作答与交卷流程与正式考试一致，交卷后可看逐题解析。</div>
+    <div class="section-title">一、整卷单练</div>
+    <p class="small">只做其中一卷/一场，交卷后进入练习复盘查看逐题解析。</p>
+    <div class="drill-grid">
+      <button class="btn primary" id="drill-obj1">只做试卷一</button>
+      <button class="btn primary" id="drill-obj2">只做试卷二</button>
+      <button class="btn primary" id="drill-subj">只做主观题</button>
+    </div>
+    <hr>
+    <div class="section-title">二、学科专项</div>
+    <div class="drill-row">
+      <label style="display:inline-flex;align-items:center;gap:6px;margin:0">学科
+        <select id="drill-subject" style="width:auto;min-width:160px"></select>
+      </label>
+      <label style="display:inline-flex;align-items:center;gap:6px;margin:0">题量
+        <select id="drill-count" style="width:auto">
+          <option value="10">10 题</option>
+          <option value="20" selected>20 题</option>
+          <option value="50">50 题</option>
+        </select>
+      </label>
+      <span class="small" id="drill-subject-info"></span>
+      <button class="btn primary" id="drill-start-subject">开始学科练习</button>
+    </div>
+    <hr>
+    <div class="section-title">三、错题重练</div>
+    <p class="small" id="drill-wrong-info">错题本为空。在练习复盘模式交卷后，答错的题会自动进入错题本。</p>
+    <div class="drill-grid">
+      <button class="btn primary" id="drill-wrong">错题重练</button>
+      <button class="btn" id="drill-open-wrongbook">打开错题本</button>
+    </div>
+    <hr>
+    <div class="btn-group">
+      <button class="btn" id="drill-back">返回首页</button>
+    </div>
+  </div>
+</div>
+
+<!-- 错题本（练习复盘专用） -->
+<div id="page-wrongbook" class="page">
+  <div class="card">
+    <h1>错题本</h1>
+    <div class="tip">练习复盘模式交卷后，已作答且答错的题会自动收录；按学科分组，支持移出错题本与错题重练。错题本保存在本机用户数据目录（桌面版：%APPDATA%\法考全真机考模拟器\错题本.json；网页版：浏览器本地存储）。</div>
+    <div id="wrongbook-summary" class="small" style="margin-bottom:6px"></div>
+    <div id="wrongbook-box"></div>
+    <div class="btn-group">
+      <button class="btn primary" id="wrongbook-close">返回首页</button>
+      <button class="btn" id="wrongbook-redrill">错题重练</button>
+      <button class="btn" id="wrongbook-clear">清空错题本</button>
+    </div>
+  </div>
+</div>
+
+<!-- 成绩记录 -->
+<div id="page-records" class="page">
+  <div class="card">
+    <h1>成绩记录</h1>
+    <p class="small">本机保存的历次模拟成绩与练习统计；历史记录按试卷一 / 试卷二 / 主观题 / 专项练习分组显示，旧记录自动兼容。</p>
+    <div id="practice-stats"></div>
+    <div id="records-box"></div>
+    <div class="btn-group">
+      <button class="btn primary" id="records-back">返回首页</button>
+      <button class="btn" id="records-clear">清空本机记录</button>
+    </div>
+    <p class="footer-note">记录保存在本机用户数据目录（桌面版：%APPDATA%\法考全真机考模拟器\成绩记录.json；网页版：浏览器本地存储）。</p>
+  </div>
+</div>
+
+<!-- 考后回顾 -->
+<div id="page-review" class="page">
+  <div class="card">
+    <h1 id="review-title">考试结果与作答回顾</h1>
+    <div id="review-content"></div>
+    <div class="btn-group">
+      <button class="btn primary" id="review-home">返回首页</button>
+      <button class="btn" id="review-retry">再模拟一次</button>
+      <button class="btn" id="review-records" style="display:none">查看成绩记录</button>
+    </div>
+  </div>
+</div>
+
+<!-- 通用对话框 -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <h3 id="modal-title"></h3>
+    <div id="modal-body" style="font-size:13px"></div>
+    <div class="btn-group" id="modal-actions"></div>
+  </div>
+</div>
+
+<!-- 剩余10分钟弹窗 -->
+<div class="timer-popup" id="timer-popup">
+  <div class="box">
+    <b>时间提醒</b>
+    <p id="timer-popup-text" style="font-size:14px;margin:8px 0">本场考试剩余时间不足 10 分钟。</p>
+    <div class="small" id="timer-popup-sub"></div>
+    <button class="btn primary" id="timer-popup-close" style="margin-top:10px">返回作答</button>
+  </div>
+</div>
+
+
+<!-- 断电/误关恢复提示 -->
+<div class="modal" id="recovery-modal">
+  <div class="modal-box">
+    <h3>检测到未完成的考试</h3>
+    <div id="recovery-body" style="font-size:13px"></div>
+    <div class="btn-group" id="recovery-actions">
+      <button class="btn primary" id="recovery-yes">恢复考试</button>
+      <button class="btn" id="recovery-no">放弃并重新开始</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- 场间等待（客观题两场之间固定间隔） -->
+<div id="page-interval" class="page">
+  <div class="card">
+    <h1>午休等待</h1>
+    <div class="ok" style="font-size:14px;padding:14px">上午场「试卷一」已交卷。请在候考区休息，下午场 14:30 开始「试卷二」。</div>
+    <div style="margin:16px 0;padding:14px;border:1px solid #c0c0c0;background:#fafafa;text-align:center">
+      <div class="small">下一场：客观题 · 试卷二（下午场）</div>
+      <div style="font-size:20px;font-weight:bold;margin:6px 0">下午场 <span id="interval-start">14:30</span> 开始，还剩 <span class="timer-box" id="interval-timer">02:30:00</span></div>
+    </div>
+    <p class="small">真实考试中，试卷一 9:00–12:00、试卷二 14:30–17:30，两卷之间为午休（约 2.5 小时），午休期间不得查阅资料或使用电子设备。「跳过午休等待」仅用于练习。</p>
+    <div class="btn-group">
+      <button class="btn primary" id="interval-go">进入试卷二</button>
+      <button class="btn" id="interval-skip">跳过午休等待（练习用）</button>
+    </div>
+  </div>
+</div>
+
+<!-- 卷间动线入口（交卷后直接给出下一卷 / 结束本场） -->
+<div class="modal" id="next-paper-modal">
+  <div class="modal-box">
+    <h3 id="next-paper-title">本场考试已结束</h3>
+    <div id="next-paper-body" style="font-size:13px"></div>
+    <div class="btn-group" id="next-paper-actions"></div>
+  </div>
+</div>
